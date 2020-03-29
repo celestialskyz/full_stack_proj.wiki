@@ -18,9 +18,12 @@
 | Column name | Data type | Details
 | ------------- |:-------------:| -----:|
 | Id | int | Not null, primary key, unique
-| description    | string |   Not null, unique|
-| location | string |    Not null, unique |
-| category | string |   Not null |
+| description | string |   Not null, unique|
+| address | string | Not null, unique |
+| city | string | Not null, unique |
+| zip | int |   Not null |
+| phone_n | int | Not null, unique |
+| category | string | Not null |
 | created_at | datetime | Not null |
 | updated_at | datetime | Not null |
 * Index on location, unique:true
