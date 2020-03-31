@@ -34,7 +34,6 @@
 | ------------- |:-------------:| -----:|
 | Id | int | Not null, primary key, unique
 | show_id    | int |  Foreign Key, Not null, unique|
-| location | string |    Not null, unique |
 | reserver_id | int |  Foreign Key, Not null |
 | time | time |   Not null |
 | date | date |   Not null |
