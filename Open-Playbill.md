@@ -1,1 +1,0 @@
-An Open Table clone for all your broadway needs because there's no business like show business.
