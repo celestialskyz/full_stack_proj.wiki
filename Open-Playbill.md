@@ -4,4 +4,4 @@ An Open Table clone for all your broadway needs because there's no business like
 
 * [Schema](https://github.com/celestialskyz/full_stack_proj/wiki/Schema)
 
-* https://github.com/celestialskyz/full_stack_proj/wiki/Sample-State
+* [Sample State](https://github.com/celestialskyz/full_stack_proj/wiki/Sample-State)
