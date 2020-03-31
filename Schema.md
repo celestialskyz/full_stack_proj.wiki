@@ -18,6 +18,7 @@
 | Column name | Data type | Details
 | ------------- |:-------------:| -----:|
 | Id | int | Not null, primary key, unique
+| name | string |   Not null|
 | description | string |   Not null, unique|
 | address | string | Not null, unique |
 | city | string | Not null, unique |
