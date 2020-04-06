@@ -21,7 +21,7 @@
 | Id | int | Not null, primary key, unique
 | name | string |   Not null|
 | description | string |   Not null, unique|
-| cost | int |   Not null|
+| cost | float |   Not null|
 | website | string |   Not null|
 | address | string | Not null, unique |
 | city | string | Not null, unique |
