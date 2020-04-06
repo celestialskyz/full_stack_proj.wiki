@@ -36,7 +36,7 @@
 | Column name | Data type | Details
 | ------------- |:-------------:| -----:|
 | Id | int | Not null, primary key, unique
-| time | int | Not null|
+| time | time | Not null|
 | show_id | int |   Not null, foreign key|
 *Index on show_id
 
