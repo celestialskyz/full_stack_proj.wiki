@@ -27,6 +27,7 @@
 | city | string | Not null, unique |
 | zip | int |   Not null |
 | phone_n | int | Not null, unique |
+| max_cap | int |   Not null |
 | category | string | Not null |
 | created_at | datetime | Not null |
 | updated_at | datetime | Not null |
@@ -76,6 +77,7 @@
 | writer_id | int |   Foreign Key, Not null |
 | show_id | int |  Foreign Key, Not null |
 | stars | int |   Not null |
+| review_category | int |   Not null |
 | created_at | datetime | Not null |
 | updated_at | datetime | Not null |
 * Writer_id references users
