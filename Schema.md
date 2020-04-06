@@ -14,7 +14,7 @@
 
 * Index on username, unique:true
 * Index on email, unique:true
-* Index on session_token, :unique:true
+
 
 # Shows
 | Column name | Data type | Details
