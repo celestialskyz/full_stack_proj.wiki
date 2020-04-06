@@ -13,7 +13,7 @@
 | updated_at | datetime | Not null |
 
 * Index on email, unique:true
-
+*index on session_token, unique:true
 
 # Shows
 | Column name | Data type | Details
