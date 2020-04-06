@@ -12,7 +12,6 @@
 | created_at | datetime | Not null |
 | updated_at | datetime | Not null |
 
-* Index on username, unique:true
 * Index on email, unique:true
 
 
