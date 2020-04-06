@@ -13,7 +13,8 @@
      * Users can see their reservations
      * Users can cancel/change their reservation
 5. Ratings/Reviews (2day)
-     * Logged in users can post a review/rating
+     * Logged in users can post and edit a review/rating
+     * 
 6. Favorites (1day)
      * Users can favorite a show
      * Users have a private list of their favorited shows
